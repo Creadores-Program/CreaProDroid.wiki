@@ -1,0 +1,1 @@
+Bienvenido a la Wiki de **CreaProDroid**, un asistente de inteligencia artificial diseñado para dispositivos Android antiguos. Aquí encontrarás toda la información necesaria para instalar, usar y contribuir al proyecto.
