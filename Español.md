@@ -40,8 +40,4 @@
 
 
 ## **Capturas de Pantalla**
-| Capturas | Capturas | Capturas |
-|----------|----------|----------|
-| ![Cap1](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250410-202418_082610.png) | ![Cap2](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250410-202425_082608.png) | ![Cap3](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250410-202334_082615.png) |
-| ![Cap4](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250410-202341_082614.png) | ![Cap5](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250410-202405_082612.png) | ![Cap6](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250410-202444_082604.png) |
-| ![Cap7](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250410-202413_082611.png) | ![Cap8](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250510-170341_050538.png) | ![Cap9](https://github.com/Creadores-Program/CreaProDroid/GithubResources/Screenshot_20250510-170346_050536.png) |
+Vea en Readme!
