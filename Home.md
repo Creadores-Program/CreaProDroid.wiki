@@ -1,4 +1,4 @@
-Selecct your Language:
+Select your Language:
 - [Español](./Español)
 - [English](./English)
 - [Italiano](./Italiano)
